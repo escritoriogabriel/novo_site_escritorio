@@ -32,3 +32,9 @@ body.blog-page, body.blog-index-page { background: linear-gradient(135deg, var(-
 .blog-index-page .cro-blog-card-media { display: block !important; }
 .blog-index-page .cro-blog-card-media img, .blog-related-card img { display: block !important; width: 100%; aspect-ratio: 1.6; object-fit: cover; }
 .blog-contact-cta a, .cro-button--whatsapp { background: #1fbd62; color: #fff !important; }
+
+
+/* Blog typography follows the homepage brand. */
+body.blog-page, body.blog-index-page { font-family: "Hind", Arial, sans-serif; }
+.blog-page h1,.blog-page h2,.blog-page h3,.blog-index-page h1,.blog-index-page h2,.blog-index-page h3 { font-family: "Young Serif", Georgia, serif; font-weight: 400; }
+.blog-article-content p,.blog-article-content li { font-family: "Hind", Arial, sans-serif; }

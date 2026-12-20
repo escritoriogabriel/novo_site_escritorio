@@ -6,7 +6,7 @@
 
   const encodeMessage = (area, situation) => {
     const areaLabel = area === 'geral' ? 'atendimento geral' : area;
-    return `Olá, Dr. Gabriel! Vim pelo site e preciso de ajuda com ${situation}. [${areaLabel}]`;
+    return `Olá, Dr. Gabriel, tudo bem?\nVim pelo site e tenho uma questão relacionada a ${situation}... [${areaLabel}]`;
   };
 
   const track = (name, params = {}) => {
