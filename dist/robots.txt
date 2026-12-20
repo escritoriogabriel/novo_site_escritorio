@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /site-config.js
+Sitemap: https://www.gabrielcorrea.adv.br/sitemap.xml
