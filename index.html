@@ -155,6 +155,10 @@
       <a class="brand" href="/" aria-label="Gabriel Corrêa Advocacia, página inicial">
         <img src="assets/logo.png" width="220" height="42" alt="Gabriel Corrêa Advocacia" fetchpriority="high">
       </a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only">Abrir menu</span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
       <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
         <a href="#atuacao">Áreas</a>
         <a href="#situacoes">Situações</a>
@@ -647,7 +651,7 @@
     <section class="cro-section cro-contact contact-section section-dark" id="contato">
       <div class="container contact-inner reveal">
         <h2>Precisa analisar o seu caso?</h2>
-        <p class="contact-lede">Envie sua mensagem pelo WhatsApp para receber orientação sobre documentos, prazos e próximos passos.</p>
+        <p class="contact-lede">Envie sua mensagem pelo WhatsApp para receber orientação sobre documentos, prazos e próximos passos. O atendimento inicial é direto com o advogado.</p>
         <a class="button button-whatsapp" href="https://wa.me/5547988670233?text=Ol%C3%A1%2C%20Dr.%20Gabriel.%20Vim%20pelo%20site%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%3A%20an%C3%A1lise%20do%20meu%20caso." data-whatsapp data-area="geral" data-situation="análise do meu caso" data-position="final">Iniciar atendimento no WhatsApp</a>
         <div class="contact-details">
           <span>(47) 98867-0233</span>
@@ -659,19 +663,32 @@
   </main>
 
   <footer class="site-footer">
-    <div class="cro-container cro-contact-grid container" aria-label="Contato do escritório">
+    <div class="container footer-heading">
       <div>
+        <span class="footer-kicker">Contato e localização</span>
+        <h2>Converse diretamente com o advogado.</h2>
+      </div>
+      <a class="footer-whatsapp" href="https://wa.me/5547988670233?text=Ol%C3%A1%2C%20Dr.%20Gabriel.%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20meu%20caso." data-whatsapp data-area="geral" data-situation="falar sobre meu caso" data-position="footer-cta">Falar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container footer-location-grid">
+      <div class="footer-contact-column">
         <span class="footer-label">Escritório</span>
         <strong>Gabriel Corrêa Advocacia</strong>
-        <p>Atendimento presencial em Balneário Camboriú, SC, e online (exceto Rio Grande do Sul).</p>
+        <p>Atendimento presencial em Balneário Camboriú e online em todo o Brasil.</p>
+        <div class="footer-contact-list">
+          <a href="https://wa.me/5547988670233?text=Ol%C3%A1%2C%20Dr.%20Gabriel.%20Vim%20pelo%20site%20e%20preciso%20de%20orienta%C3%A7%C3%A3o." data-whatsapp data-area="geral" data-situation="orientação jurídica" data-position="footer">(47) 98867-0233</a>
+          <span>OAB/SC 63.737</span>
+        </div>
+        <p class="footer-note">Atendimento humano, comunicação clara e análise individual de cada caso.</p>
       </div>
-      <div>
-        <span class="footer-label">WhatsApp</span>
-        <a href="https://wa.me/5547988670233?text=Ol%C3%A1%2C%20Dr.%20Gabriel.%20Vim%20pelo%20site%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%3A%20contato%20pelo%20rodap%C3%A9%20do%20site." data-whatsapp data-area="geral" data-situation="contato pelo rodapé do site" data-position="footer">(47) 98867-0233</a>
+      <div class="footer-address-column">
+        <span class="footer-label">Atendimento presencial</span>
+        <strong>Benvenutti Business Center</strong>
+        <address>Rua 700, 489 — Centro<br>Balneário Camboriú — SC</address>
+        <a class="footer-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+700,+489,+Centro,+Balne%C3%A1rio+Cambori%C3%BA,+SC,+Brasil" target="_blank" rel="noopener">Ver rota no Google Maps <span aria-hidden="true">↗</span></a>
       </div>
-      <div>
-        <span class="footer-label">Endereço</span>
-        <p>Rua 700, 489, Centro<br>Balneário Camboriú, SC</p>
+      <div class="footer-map-wrap">
+        <iframe title="Mapa com a localização do escritório Gabriel Corrêa Advocacia" src="https://www.google.com/maps?q=Rua+700,+489,+Centro,+Balne%C3%A1rio+Cambori%C3%BA,+SC,+Brasil&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </div>
     <div class="container footer-top">
@@ -688,7 +705,7 @@
     </div>
     <div class="container footer-bottom">
       <span>© <span data-year>2026</span> Gabriel Corrêa Advocacia. OAB/SC 63.737.</span>
-      <span>Balneário Camboriú, SC</span>
+      <span>Rua 700, 489 — Centro, Balneário Camboriú — SC</span>
     </div>
   </footer>
 
