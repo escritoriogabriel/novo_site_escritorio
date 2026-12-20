@@ -117,7 +117,7 @@ p, li, .hero-lede, .section-intro > p:last-child, .situation-card p, .about-copy
 .cro-contact-grid p, .cro-contact-grid a { margin: 0; color: #31516b; font-size: 14px; }
 .cro-contact-grid a { text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 .floating-whatsapp { background: linear-gradient(135deg, var(--cro-green), var(--cro-green-deep)) !important; color: #081725 !important; border-radius: 10px !important; }
-.card-index, .eyebrow, .section-count, .footer-bottom { font-size: 12px; }
+.card-index, .eyebrow, .section-count, .footer-bottom { font-size: 9px; }
 @media (max-width: 680px) { .cro-contact-grid { grid-template-columns: 1fr; gap: 18px; } .hero-actions { align-items: stretch; } .hero-actions .button { width: 100%; } }
 
 
