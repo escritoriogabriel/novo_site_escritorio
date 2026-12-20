@@ -21,7 +21,7 @@
   --radius-md: 14px;
   --max: 1180px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --font-display: "Young Serif", Georgia, serif;
+  --font-display: "Libre Baskerville", Georgia, "Times New Roman", serif;
   --font-sans: "Hind", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
 }
 
@@ -190,9 +190,9 @@ h2,
 h3 {
   margin-top: 0;
   font-family: var(--font-display);
-  font-weight: 400;
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
   color: var(--navy);
 }
 
@@ -337,29 +337,35 @@ p {
 
 .hero-facts {
   list-style: none;
-  margin: 42px 0 0;
-  padding: 18px 0 0;
+  margin: 34px 0 0;
+  padding: 20px 0 0;
   border-top: 1px solid var(--line);
   display: flex;
   flex-wrap: wrap;
-  gap: 12px 28px;
-  font-size: 14px;
+  gap: 10px 12px;
+  font-size: 13.5px;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--navy);
 }
 
 .hero-facts li {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--white);
+  border: 1px solid rgba(30, 73, 111, 0.22);
+  box-shadow: 0 2px 8px rgba(8, 23, 37, 0.04);
 }
 
 .hero-facts li::before {
   content: "";
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: var(--bronze);
+  flex-shrink: 0;
 }
 
 /* Areas Section */
@@ -408,8 +414,8 @@ p {
 
 .area-row strong {
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.3125rem;
+  font-weight: 700;
+  font-size: 1.25rem;
   color: var(--navy);
 }
 
@@ -483,9 +489,9 @@ p {
 .urgent-callout strong {
   color: #7c1f27;
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.3125rem;
-  line-height: 1.2;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.24;
 }
 
 .urgent-callout > span:not(.urgent-pulse):not(.urgent-label) {
@@ -662,6 +668,8 @@ p {
 
 .about-copy p {
   color: #eef3f7;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .about-copy .text-link {
@@ -693,25 +701,9 @@ p {
 }
 
 .step {
-  display: grid;
-  grid-template-columns: 34px 1fr;
-  gap: 18px;
+  display: block;
   padding: 22px 0;
   border-bottom: 1px solid var(--line);
-}
-
-.step-number {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--white);
-  font-size: 14px;
-  font-weight: 700;
-  margin-top: 2px;
 }
 
 .step p {
@@ -891,8 +883,8 @@ p {
 .cro-contact-grid strong {
   display: block;
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.25rem;
+  font-weight: 700;
+  font-size: 1.2rem;
   color: var(--navy);
   margin-bottom: 6px;
 }
@@ -1078,44 +1070,42 @@ p {
   }
 
   .header-inner {
-    height: 70px;
+    height: 68px;
+    gap: 10px;
   }
 
   .brand img {
-    height: 36px;
+    height: 29px;
+    width: auto;
+    max-width: 158px;
   }
 
   .menu-toggle {
-    display: block;
+    display: none;
   }
 
   .site-nav {
-    display: none;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    right: 0;
-    padding: 18px 16px 24px;
-    background: var(--white);
-    border-bottom: 1px solid var(--line);
-    box-shadow: var(--shadow-md);
-  }
-
-  .site-nav.menu-open {
     display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 6px;
+    align-items: center;
+    gap: 0;
   }
 
-  .site-nav.menu-open a:not(.nav-cta) {
-    display: block;
-    padding: 10px 8px;
+  .site-nav a:not(.nav-cta) {
+    display: none !important;
   }
 
   .nav-cta {
-    justify-content: center;
-    margin-top: 8px;
+    min-height: 38px;
+    padding: 8px 13px;
+    font-size: 13px;
+    white-space: nowrap;
+    margin-top: 0;
+  }
+
+  .nav-cta[data-whatsapp]::before {
+    width: 16px;
+    height: 16px;
+    flex-basis: 16px;
   }
 
   .hero-actions {
@@ -1161,6 +1151,40 @@ p {
   .situation-grid,
   .article-grid {
     grid-template-columns: 1fr;
+  }
+
+  .article-card {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .article-card .article-body {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 14px 14px 16px;
+    min-width: 0;
+  }
+
+  .article-card .article-body h3 {
+    font-size: 1.05rem;
+    line-height: 1.28;
+    margin: 2px 0 6px;
+  }
+
+  .article-card .article-body p {
+    font-size: 0.875rem;
+    line-height: 1.48;
+    margin: 0 0 12px;
+  }
+
+  .article-card img {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    height: 100%;
+    min-height: 120px;
+    object-fit: cover;
   }
 
   .about-photo {
