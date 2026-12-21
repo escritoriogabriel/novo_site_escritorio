@@ -311,7 +311,7 @@ p {
 
 /* Hero */
 .hero {
-  background: linear-gradient(135deg, var(--ivory) 0%, var(--paper) 72%);
+  background: linear-gradient(135deg, #fff1d4 0%, var(--paper) 72%);
   border-bottom: 1px solid var(--line);
   padding: clamp(64px, 8vw, 108px) 0 clamp(56px, 7vw, 88px);
 }
